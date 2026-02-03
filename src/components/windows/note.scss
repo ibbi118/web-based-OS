@@ -1,0 +1,12 @@
+.note-window{
+    height: 100%;
+    overflow-y: auto;
+    padding: 1rem;
+    padding-bottom: 2rem;
+    font-size: 0.95rem;
+
+
+    pre{
+        background-color: transparent !important;
+    }
+}

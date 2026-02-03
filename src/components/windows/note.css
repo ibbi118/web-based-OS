@@ -1,0 +1,10 @@
+.note-window {
+  height: 100%;
+  overflow-y: auto;
+  padding: 1rem;
+  padding-bottom: 2rem;
+  font-size: 0.95rem;
+}
+.note-window pre {
+  background-color: transparent !important;
+}/*# sourceMappingURL=note.css.map */

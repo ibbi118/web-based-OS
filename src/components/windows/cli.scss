@@ -1,0 +1,19 @@
+.cli-window{
+    height: 100%;
+    overflow: auto;
+    padding-bottom: 2rem;
+
+   div[name="react-console-emulator"] {
+  background-color: #0c0c0c;
+  font-family: monospace;
+}
+
+span[name="prompt"] {
+  color: #00ff9c !important;
+}
+
+input[name="command-input"] {
+  color: #ffffff !important;
+}
+
+}
